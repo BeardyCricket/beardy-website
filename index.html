@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beardy Cricket | Social cricket for grown-ups in SW London</title>
+  <meta name="description" content="Short games. Soft ball. Big laughs. Social cricket for adults in Wimbledon, Thames Ditton and Kingston. No kit, no experience, no pressure. Pay as you go.">
+  <meta property="og:title" content="Beardy Cricket | Social cricket for grown-ups">
+  <meta property="og:description" content="Short games. Soft ball. Big laughs. Book a game in Wimbledon, Thames Ditton or Kingston.">
+  <meta property="og:image" content="assets/logo-full.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#184D38">
+  <link rel="icon" href="assets/mark-colour.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@600;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+
+  <div class="announce">Indoor season is on: Wednesdays in Wimbledon · Fridays in Thames Ditton · Outdoor Kingston returns in April</div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Beardy Cricket home">
+        <img class="brand__mark" src="assets/mark-colour.png" alt="" width="46" height="47">
+        <img class="brand__word" src="assets/wordmark-colour.png" alt="Beardy Cricket" width="120" height="55">
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#venues">Venues</a>
+        <a href="#leaderboards">Honours Board</a>
+        <a data-link="statsLogin" href="https://scorer.beardycricket.com/stats.html">My stats</a>
+        <a href="#faq">FAQs</a>
+        <a class="btn btn--primary btn--sm" href="#book">Book a game</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="hero__copy">
+          <span class="eyebrow">Social cricket for grown-ups</span>
+          <h1>Cricket’s had a reputation.</h1>
+          <p class="hero__lede">Too long. Too serious. A bit of a closed shop. Beardy Cricket is different…</p>
+          <p class="hero__body">Short games. Soft ball. Big laughs. Never played, haven’t picked up a bat since school, or play every weekend, you’ll fit right in.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--primary btn--lg" href="#book">Book a game</a>
+            <a class="btn btn--outline btn--lg" href="#how">How it works</a>
+          </div>
+          <ul class="chips" aria-label="Good to know">
+            <li>✓ All equipment provided</li>
+            <li>✓ Pay as you go</li>
+            <li>✓ Everyone bats, everyone bowls</li>
+            <li>✓ All abilities welcome</li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <video class="hero__photo" autoplay muted loop playsinline>
+            <source src="assets/website-video.mp4" type="video/mp4">
+          </video>
+          <div class="next-games" id="next-games" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="section--tight">
+      <div class="wrap">
+        <div class="story">
+          <div class="why"><h3>Short games</h3><p>Cricket that fits around busy lives. No all-day marathons here.</p></div>
+          <div class="why"><h3>Playing for fun</h3><p>It’s all about enjoyment, not winning. No pressure, just a good time.</p></div>
+          <div class="why"><h3>Always in the action</h3><p>Everyone bats, everyone bowls. No long stints on the sidelines.</p></div>
+          <div class="why"><h3>Feel good, play social</h3><p>Fresh air (or a warm sports hall), a friendly knockabout and new people to meet.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOK -->
+    <section class="section section--green" id="book">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Book a game</span>
+          <h2>Pick a game</h2>
+          <p>Numbers are capped so everyone gets a proper go. Book one game at a time, no membership required.</p>
+        </div>
+        <div class="tabs" id="session-tabs" role="tablist" aria-label="Filter by venue"></div>
+        <div class="sessions" id="sessions" aria-live="polite"></div>
+        <p class="sessions-note">Can’t make these? <a href="#join">Get new dates by email</a> · Coming with friends? You can book more than one place at checkout.</p>
+        <p class="sessions-note" id="spaces-freshness"></p>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2>Your first game, start to finish</h2>
+          <p>Nervous? Most people are. Here’s exactly what happens.</p>
+        </div>
+        <ol class="steps">
+          <li class="step"><strong>Book online</strong><span>Takes a minute. We’ll email you the details before the game.</span></li>
+          <li class="step"><strong>Turn up in trainers</strong><span>Comfy clothes and a drink. Bats, balls and stumps are on us.</span></li>
+          <li class="step"><strong>We pair you up</strong><span>Each pair bats 4 overs (6 balls an over). Get out? Lose 5 runs and carry on batting.</span></li>
+          <li class="step"><strong>Bowl, field, laugh</strong><span>Everyone bowls, and throwing is fine if you haven't perfected your bowling action. The winning pair get a golden beard badge.</span></li>
+        </ol>
+        <div class="explainer">
+          <div class="video" id="explainer">
+            <button type="button" aria-label="Play the explainer video"><span>
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+              Watch how indoor games work</span></button>
+          </div>
+          <div class="explainer__copy">
+            <h3>Short games, done properly</h3>
+            <p>Indoor games last about an hour; outdoor summer games about 90 minutes. Soft ball, so no pads, gloves or helmets.</p>
+            <p><strong>Indoors, the walls play too.</strong> The back wall is the boundary: 4 runs if it bounces, 6 runs if it doesn’t. Every other wall is a run. Hit the ceiling and you’re out.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERBOARDS (live from the scorer) -->
+    <section class="section section--sand" id="leaderboards">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Bragging rights</span>
+          <h2>Honours Board</h2>
+          <p>Nobody takes it too seriously. Well, almost nobody. Updated after every game.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="panel panel--beard">
+            <h3>Golden Beard table</h3>
+            <span class="panel__sub">Most golden beards in the last 10 games</span>
+            <div id="gb-board"></div>
+          </div>
+          <div class="panel panel--pairs">
+            <h3>Recent winners</h3>
+            <span class="panel__sub">Top 3 pairs from the last 5 games</span>
+            <div class="matches" id="pairs"></div>
+          </div>
+        </div>
+        <p class="stats-foot">Want your own numbers? <a data-link="statsLogin" href="https://scorer.beardycricket.com/stats.html">Log in to your stats →</a></p>
+      </div>
+    </section>
+
+    <!-- STATS PORTAL -->
+    <section class="section" id="stats">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Your stats portal</span>
+          <h2>See your score after every match</h2>
+        </div>
+        <div class="portal">
+          <div class="portal__free">
+            <h3>Free for every player</h3>
+            <ul class="ticks">
+              <li><span><strong>Scorecards</strong> from every game you’ve played</span></li>
+              <li><span><strong>Beardy mini-challenges</strong> to chase each game</span></li>
+              <li><span><strong>Your spirit cricketer</strong>: the pro your stats say you play like</span></li>
+            </ul>
+            <div class="btns"><a class="btn btn--outline" data-link="statsLogin" href="https://scorer.beardycricket.com/stats.html">Log in to my stats</a></div>
+          </div>
+          <div class="portal__paid">
+            <span class="eyebrow" style="color: var(--cream);">Stats for Balls</span>
+            <h3>Buy us a ball, get 4 months of extra stats</h3>
+            <p>In our first year we got through 27 balls! Buy us one (<span data-price="statsForBalls">£6</span>) and we’ll say thanks with:</p>
+            <ul class="ticks">
+              <li><span><strong>Ball-by-ball video clips</strong> of your shots and wickets (available at most of our games)</span></li>
+              <li><span><strong>Detailed stats</strong>: form, dismissals, win zones and how you fare against other players</span></li>
+            </ul>
+            <div class="btns"><a class="btn btn--light" data-link="statsForBalls" href="https://beardy-cricket.sumupstore.com/product/stats-for-balls">Buy us a ball</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENUES -->
+    <section class="section section--tight" id="venues">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">Venues</span><h2>Where we play</h2></div>
+        <div class="venues">
+          <div class="venue">
+            <span class="venue__tag">Indoors · Wednesdays</span>
+            <h3>Wimbledon College</h3>
+            <p>From 7:05pm · £10.50<br>Free parking on site. Walkable from Wimbledon and Raynes Park stations.</p>
+            <div class="venue__links"><a href="#book" data-venue-tab="wimbledon">See dates</a><a href="https://maps.google.com/?q=Wimbledon+College+Edge+Hill+SW19" rel="noopener" target="_blank">Directions ↗</a></div>
+          </div>
+          <div class="venue">
+            <span class="venue__tag">Indoors · Fridays</span>
+            <h3>Esher College, Thames Ditton</h3>
+            <p>From 5:50pm · £9.75<br>Free parking on site. 5 minutes’ walk from Thames Ditton station, 10 minutes from Esher station.</p>
+            <div class="venue__links"><a href="#book" data-venue-tab="thames_ditton">See dates</a><a href="https://maps.google.com/?q=Esher+College+Thames+Ditton" rel="noopener" target="_blank">Directions ↗</a></div>
+          </div>
+          <div class="venue">
+            <span class="venue__tag">Outdoors · Thursdays · from April</span>
+            <h3>Fairfield Rec, Kingston</h3>
+            <p>Summer evenings right in the centre of Kingston. On-street parking.</p>
+            <div class="venue__links"><a href="#join">Notify me</a><a href="https://maps.google.com/?q=Fairfield+Recreation+Ground+Kingston" rel="noopener" target="_blank">Directions ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GROUPS -->
+    <section class="section section--tight" id="groups">
+      <div class="wrap">
+        <div class="groups">
+          <div>
+            <h2>Book a private match for birthdays, socials and meet-ups</h2>
+            <p style="margin-top: 10px; font-size: 17px;">A private game for your group. Everyone involved, nobody stuck on the boundary.</p>
+          </div>
+          <div class="btns">
+            <a class="btn btn--light btn--lg" href="#join" data-link="email" data-fallback="#join">Get a group quote</a>
+            <a class="btn btn--ghost-light btn--lg" href="#book">Or bring friends to a game</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--tight" id="faq">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">FAQs</span><h2>Quick answers</h2></div>
+        <div class="faq">
+          <details open><summary>How much is it?</summary><p>£9.75 at Thames Ditton and £10.50 at Wimbledon, per game. That covers the hall, insurance and kit. No membership required.</p></details>
+          <details><summary>Do I need to be any good?</summary><p>Not at all. Most players hadn’t picked up a bat in years, and some never had. Our innovative scoring app even matches up batters and bowlers based on their skill, so we avoid uneven contests whenever possible.</p></details>
+          <details><summary>What do I need to bring?</summary><p>Comfy clothes, trainers and maybe a drink. We bring bats, balls, stumps and good vibes.</p></details>
+          <details><summary>Is it just for blokes with beards?</summary><p>Nope. Everyone’s welcome. The name’s a nod to cricket’s old-school image — and the fact you don’t have to be the fittest or youngest to play. Beards optional.</p></details>
+          <details><summary>How long is a game?</summary><p>Indoor games last about an hour; outdoor summer games about 90 minutes.</p></details>
+          <details><summary>Is it competitive?</summary><p>Not really. Keeping score is part of the fun, and the winners of each match get the now famous golden beard badges. But it’s really about having a good time. No serious sledging.</p></details>
+                    <details><summary>Is there a minimum age?</summary><p>Yes, you need to be 18 or over to play.</p></details>
+          <details><summary>What if it rains?</summary><p>Indoors, it doesn’t matter. Outdoors, we play on where it’s safe and let you know if we have to call it off.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMAIL SIGN-UP -->
+    <section class="section section--green" id="join">
+      <div class="wrap signup">
+        <div class="section-head" style="margin: 0;">
+          <span class="eyebrow">Stay in the loop</span>
+          <h2>Want to keep up to date?</h2>
+          <p>Get new dates, free nets and the occasional daft stat. Unsubscribe any time.</p>
+        </div>
+        <form class="form" data-mailchimp novalidate>
+          <div class="form__row">
+            <div class="field"><label for="fname">First name</label><input id="fname" name="FNAME" type="text" autocomplete="given-name"></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="EMAIL" type="email" autocomplete="email" required></div>
+          </div>
+          <div class="field">
+            <label for="where">Where would you play?</label>
+            <select id="where" name="LOCATION">
+              <option>Wimbledon</option>
+              <option>Thames Ditton</option>
+              <option>Kingston (outdoors)</option>
+            </select>
+          </div>
+          <button class="btn btn--primary btn--lg" type="submit">Keep me posted</button>
+          <p class="form__msg" aria-live="polite"></p>
+          <p class="form__small">We’ll only email you about Beardy Cricket. Unsubscribe any time.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- NEW AREA -->
+    <section class="section" id="new-area">
+      <div class="wrap signup">
+        <div class="section-head" style="margin: 0;">
+          <span class="eyebrow">Not near us?</span>
+          <h2>Bring Beardy to your area</h2>
+          <p>Tell us where you’d like to play. Once enough people near you are keen, we’ll look for a venue.</p>
+          <p>Fancy helping run it? Every new area needs a couple of Beardy Captains to bring the kit and welcome people, and captains play for free.</p>
+        </div>
+        <form class="form form--light" data-mailchimp data-signup="new_area" novalidate>
+          <div class="form__row">
+            <div class="field"><label for="na-fname">First name</label><input id="na-fname" name="FNAME" type="text" autocomplete="given-name"></div>
+            <div class="field"><label for="na-email">Email</label><input id="na-email" name="EMAIL" type="email" autocomplete="email" required></div>
+          </div>
+          <div class="field">
+            <label for="na-where">Where should we play next?</label>
+            <input id="na-where" name="LOCATION" type="text" placeholder="Town or area, e.g. Twickenham" required>
+          </div>
+          <label class="check"><input type="checkbox" name="CAPTAIN" value="Yes"> I’d be up for helping run a game near me (Beardy Captain)</label>
+          <button class="btn btn--primary btn--lg" type="submit">Count me in</button>
+          <p class="form__msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__brand">
+        <img src="assets/mark-white.png" alt="" width="54" height="64">
+        <img src="assets/wordmark-white.png" alt="Beardy Cricket" width="140" height="63">
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#book">Book a game</a>
+        <a data-link="statsLogin" href="https://scorer.beardycricket.com/stats.html">Player stats login</a>
+        <a href="#new-area">Bring Beardy to your area</a>
+        <a data-link="instagram" href="#" rel="noopener" target="_blank">Instagram</a>
+        <a data-link="email" href="#">Email us</a>
+      </nav>
+      <p class="footer__legal">© <span id="year">2026</span> Beardy Cricket · Short games. Big laughs. No experience needed.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky booking bar -->
+  <div class="book-bar">
+    <span class="book-bar__txt" id="book-bar-text"><strong>Short games · soft ball</strong><span>No kit needed</span></span>
+    <a class="btn btn--primary" href="#book">Book a game</a>
+  </div>
+
+  <!-- Email sign-up popup -->
+  <div id="mc-popup" class="popup-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="popup-title">
+    <div class="popup">
+      <button class="popup__close" id="mc-popup-close" aria-label="Close">&#x2715;</button>
+      <div class="popup__head">
+        <h2 id="popup-title">Hear more about Beardy Cricket</h2>
+        <p>Leave your details and we'll keep you up to date with new dates and match availability.</p>
+      </div>
+      <div class="popup__body">
+        <form class="form" data-mailchimp>
+          <div class="field">
+            <label class="visually-hidden" for="popup-fname">First name</label>
+            <input id="popup-fname" type="text" name="FNAME" placeholder="First name" autocomplete="given-name">
+          </div>
+          <div class="field">
+            <label class="visually-hidden" for="popup-email">Email address</label>
+            <input id="popup-email" type="email" name="EMAIL" placeholder="Email address" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label class="visually-hidden" for="popup-location">Where do you play?</label>
+            <input id="popup-location" type="text" name="LOCATION" placeholder="Your location">
+          </div>
+          <button class="btn btn--primary" type="submit">Keep me posted</button>
+          <p class="form__msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimised popup tab (shown after popup is closed) -->
+  <button id="mc-popup-tab" class="popup-tab" hidden aria-label="Sign up for email updates">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+    Join our email list and hear more
+  </button>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/mailchimp.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
