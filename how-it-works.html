@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works | Beardy Cricket</title>
+  <meta name="description" content="Everything you need to know before your first Beardy Cricket game. Format, scoring, what to bring and what to expect.">
+  <meta property="og:title" content="How Beardy Cricket works">
+  <meta property="og:description" content="Short games. Soft ball. Big laughs. Here's exactly what happens at a Beardy Cricket game.">
+  <meta property="og:image" content="assets/logo-full.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#184D38">
+  <link rel="icon" href="assets/mark-colour.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@600;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .hiw-hero { background: var(--green); color: var(--cream); padding: 56px 0 64px; }
+    .hiw-hero .eyebrow { color: var(--olive); }
+    .hiw-hero h1 { color: var(--cream); font-size: clamp(32px, 5vw, 52px); margin-bottom: 16px; }
+    .hiw-hero p { font-size: 19px; max-width: 560px; opacity: 0.9; }
+
+    .hiw-video { background: var(--sand); padding: 56px 0; }
+    .hiw-video .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .hiw-video__copy h2 { margin-bottom: 12px; }
+    .hiw-video__copy p { font-size: 17px; margin-bottom: 0; }
+    @media (max-width: 700px) { .hiw-video .wrap { grid-template-columns: 1fr; } }
+
+    .rules-block { background: var(--white); border-radius: var(--radius); padding: 36px 40px; box-shadow: var(--shadow); margin-top: 32px; }
+    .rules-block h3 { font-size: 20px; margin-bottom: 20px; color: var(--green); }
+    .rules-block ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+    .rules-block ul li { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.6; color: #444; }
+    .rules-block ul li::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--olive); flex-shrink: 0; margin-top: 7px; }
+    @media (max-width: 600px) { .rules-block { padding: 24px 20px; } }
+
+    .scoring-box { background: var(--green); color: var(--cream); border-radius: var(--radius); padding: 32px 36px; margin-top: 32px; }
+    .scoring-box h3 { color: var(--cream); margin-bottom: 20px; font-size: 20px; }
+    .scoring-table { width: 100%; border-collapse: collapse; }
+    .scoring-table td { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.15); font-size: 15px; }
+    .scoring-table td:last-child { text-align: right; font-weight: 700; font-size: 16px; white-space: nowrap; }
+    .scoring-table tr:last-child td { border-bottom: none; }
+    @media (max-width: 600px) { .scoring-box { padding: 24px 20px; } }
+
+    .indoor-extra { background: var(--sand); border-radius: var(--radius); padding: 28px 32px; margin-top: 24px; }
+    .indoor-extra ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+    .indoor-extra ul li { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.6; color: #444; }
+    .indoor-extra ul li::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--green); flex-shrink: 0; margin-top: 7px; }
+    @media (max-width: 600px) { .indoor-extra { padding: 20px 16px; } }
+
+    .bring-list { list-style: none; padding: 0; margin: 32px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .bring-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 16px; }
+    .bring-list li::before { content: '✓'; font-weight: 700; color: var(--green); font-size: 18px; flex-shrink: 0; }
+
+    .hiw-cta { text-align: center; padding: 64px 24px; }
+    .hiw-cta h2 { margin-bottom: 12px; }
+    .hiw-cta p { font-size: 17px; margin-bottom: 32px; }
+  </style>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+
+  <div class="announce">Indoor season is on: Wednesdays in Wimbledon · Fridays in Thames Ditton · Outdoor Kingston returns in April</div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Beardy Cricket home">
+        <img class="brand__mark" src="assets/mark-colour.png" alt="" width="46" height="47">
+        <img class="brand__word" src="assets/wordmark-colour.png" alt="Beardy Cricket" width="120" height="55">
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/#how">How it works</a>
+        <a href="/#venues">Venues</a>
+        <a href="/#leaderboards">Honours Board</a>
+        <a data-link="statsLogin" href="https://scorer.beardycricket.com/stats.html">My stats</a>
+        <a href="/#faq">FAQs</a>
+        <a class="btn btn--primary btn--sm" href="/#book">Book a game</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hiw-hero">
+      <div class="wrap">
+        <span class="eyebrow">Your first game</span>
+        <h1>How Beardy Cricket works</h1>
+        <p>Never played? Haven't picked up a bat since school? Here's everything you need to know before you turn up.</p>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="hiw-video">
+      <div class="wrap">
+        <div class="hiw-video__copy">
+          <span class="eyebrow">Watch first</span>
+          <h2>Two minutes and you'll get it</h2>
+          <p>This video covers the indoor format — the walls, the scoring and what a typical game looks like. Worth a watch before your first game.</p>
+        </div>
+        <div class="video" id="explainer">
+          <button type="button" aria-label="Play the explainer video"><span>
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+            Watch how indoor games work</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE FORMAT -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">The format</span>
+          <h2>Cricket, but with a few Beardy tweaks</h2>
+          <p>We play a relaxed form of the game called <strong>pairs cricket</strong> — it keeps things moving, keeps everyone involved, and keeps it fun.</p>
+        </div>
+
+        <div class="rules-block">
+          <h3>How it works</h3>
+          <ul>
+            <li>You'll bat in pairs for a set number of overs — usually 4, depending on the size of the group.</li>
+            <li>You score runs just like normal — boundaries, singles, overthrows and all.</li>
+            <li>If you get out, you're not done — you just lose 5 runs and carry on batting in your pair until your overs are up.</li>
+            <li>All the usual forms of getting out stand (caught, bowled, run out etc) except for LBWs.</li>
+            <li>When your pair finishes, the next pair takes over — until everyone's had a go.</li>
+            <li>We rotate the bowlers so everyone gets a chance to bowl. Don't worry — it's gentle and friendly, and underarm bowling is fine if you haven't quite perfected your action.</li>
+            <li>Unintentional wides and no balls aren't re-bowled, but they do count as 2 runs against the batting pair's score.</li>
+            <li>Bowling bonus: take a wicket with your bowling and your pair gets 2 runs added to your score. Run outs don't count.</li>
+            <li>It's all played with a soft ball, so no pads, gloves or helmets needed.</li>
+            <li>At the end, the pair with the highest score wins — but the real aim is to enjoy a knockabout, move a bit, and have a few laughs.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- INDOOR RULES -->
+    <section class="section section--sand">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Indoor matches</span>
+          <h2>How the indoor version works</h2>
+          <p>Everything above still applies indoors, plus a few tweaks to make it work in a sports hall.</p>
+        </div>
+
+        <div class="scoring-box">
+          <h3>Scoring indoors</h3>
+          <table class="scoring-table">
+            <tr><td>Back wall first — ball bounces before hitting it</td><td>4 runs</td></tr>
+            <tr><td>Back wall first — ball reaches it without bouncing</td><td>6 runs</td></tr>
+            <tr><td>Back wall reached via another wall first</td><td>1 run (counts as normal wall)</td></tr>
+            <tr><td>Any other wall — 1 run per wall hit, including on overthrows</td><td>1 run each</td></tr>
+            <tr><td>Running between the wickets</td><td>2 runs</td></tr>
+            <tr><td>Hit the ceiling (before hitting any wall)</td><td>Out</td></tr>
+            <tr><td>Getting out (all methods, not LBW)</td><td>−5 runs, carry on</td></tr>
+          </table>
+        </div>
+
+        <div class="indoor-extra">
+          <ul>
+            <li>You can be caught off the walls — apart from the back boundary wall, which doesn't count for catches.</li>
+            <li>When you're not batting, you'll be bowling, keeping wicket or fielding — everyone's always involved.</li>
+            <li>At busier sessions we may sometimes ask one pair to sit out between innings. It's a good chance to catch your breath, watch the game and have a chat with your batting partner.</li>
+            <li>It's fast paced, and with everyone in a much smaller space, indoor games are even more social than our outdoor matches.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT TO BRING -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">What to bring</span>
+          <h2>Not much</h2>
+          <p>Seriously. Here's the full list:</p>
+        </div>
+        <ul class="bring-list">
+          <li>Comfy clothes you can move in</li>
+          <li>Trainers (no studs or spikes indoors)</li>
+          <li>A water bottle or drink</li>
+          <li>Yourself — we bring everything else</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--green">
+      <div class="hiw-cta">
+        <span class="eyebrow" style="color: var(--olive);">Ready?</span>
+        <h2 style="color: var(--cream);">Book your first game</h2>
+        <p style="color: rgba(244,229,202,0.85);">Numbers are capped so everyone gets a proper go. No membership required.</p>
+        <a class="btn btn--light btn--lg" href="/#book">See available dates</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__brand">
+        <img src="assets/mark-white.png" alt="" width="54" height="64">
+        <img src="assets/wordmark-white.png" alt="Beardy Cricket" width="140" height="63">
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="/#book">Book a game</a>
+        <a data-link="statsLogin" href="https://scorer.beardycricket.com/stats.html">Player stats login</a>
+        <a href="/#new-area">Bring Beardy to your area</a>
+        <a data-link="instagram" href="#" rel="noopener" target="_blank">Instagram</a>
+        <a data-link="email" href="#">Email us</a>
+      </nav>
+      <p class="footer__legal">© <span id="year">2026</span> Beardy Cricket · Short games. Big laughs. No experience needed.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
